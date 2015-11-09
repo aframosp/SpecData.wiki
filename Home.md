@@ -20,9 +20,9 @@ Then run the `DescargaFITS` notebook if you want download a list of objects. It 
 
 If you have the spectra `.fits` located in LIST1 you can directly run `SpecData` notebook.
 
-You can see a plot of the model and observed spectrum like:
+You can see a plot of the model and observed spectrum like:![](https://github.com/aframosp/SpecData/blob/master/F1.png)
 
-
+The data about the fittings are in LIST1 and in a format `TABLA_obj_name.tbl`
 
 
 
